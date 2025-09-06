@@ -1,0 +1,269 @@
+/* ===============================
+   Global Reset & Base Styles
+================================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Roboto", sans-serif;
+  background-color: #1e0b2e; /* Darker, elegant background */
+  color: #ffffff;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+button {
+  cursor: pointer;
+  font-family: inherit;
+}
+
+/* ===============================
+   Main Layout
+================================= */
+.main-container {
+  width: 100%;
+  max-width: 1000px;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* ===============================
+   Navbar
+================================= */
+.nav-bar {
+  background: linear-gradient(90deg, #3a0f52, #2c0e3a);
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.top-image {
+  width: 120px;
+}
+
+.score-div {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.score-name {
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.score {
+  font-weight: bold;
+  margin-left: 5px;
+  color: #ffcc00;
+}
+
+.timer-div {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.timer-img {
+  width: 22px;
+}
+
+.time {
+  font-weight: bold;
+  font-size: 18px;
+}
+
+/* ===============================
+   Game Active State
+================================= */
+.content-div {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px;
+}
+
+.first-div {
+  text-align: center;
+  width: 100%;
+}
+
+.big-image {
+  width: 320px;
+  height: 220px;
+  object-fit: cover;
+  margin-bottom: 25px;
+  border-radius: 12px;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+/* Tabs */
+.tab-elememts {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-bottom: 25px;
+}
+
+.tab-button {
+  background: transparent;
+  border: none;
+  font-size: 18px;
+  font-weight: 500;
+  color: #ffffff;
+  padding: 8px 0;
+  border-bottom: 3px solid transparent;
+  transition: color 0.3s, border-color 0.3s;
+}
+
+.tab-button:hover {
+  color: #ffcc00;
+}
+
+.highest-text {
+  color: #ffcc00;
+  border-color: #ffcc00;
+}
+
+/* Thumbnails */
+.thumbnail-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(90px, 1fr));
+  gap: 15px;
+}
+
+.image-button {
+  border: none;
+  background: transparent;
+}
+
+.thumbnail-item {
+  width: 100%;
+  border-radius: 10px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.thumbnail-item:hover {
+  transform: scale(1.07);
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.6);
+}
+
+/* ===============================
+   Game Over State
+================================= */
+.second-div {
+  background-color: #2c0e3a;
+  padding: 40px;
+  border-radius: 16px;
+  text-align: center;
+  width: 100%;
+  max-width: 420px;
+  box-shadow: 0px 6px 16px rgba(0, 0, 0, 0.6);
+}
+
+.trophy-image {
+  width: 200px;
+  margin-bottom: 25px;
+}
+
+.main-head {
+  font-size: 20px;
+  margin-bottom: 10px;
+  font-weight: 500;
+}
+
+.your-score {
+  font-size: 30px;
+  font-weight: bold;
+  color: #ffcc00;
+  margin-bottom: 25px;
+}
+
+.play-button {
+  background-color: #ffcc00;
+  border: none;
+  border-radius: 28px;
+  padding: 14px 28px;
+  color: #2c0e3a;
+  font-size: 16px;
+  font-weight: bold;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.play-button:hover {
+  background-color: #e6b800;
+  transform: translateY(-2px);
+}
+
+.restart {
+  width: 22px;
+}
+
+/* ===============================
+   Responsive Design
+================================= */
+@media (max-width: 768px) {
+  .big-image {
+    width: 260px;
+    height: 180px;
+  }
+
+  .tab-elememts {
+    gap: 15px;
+  }
+
+  .tab-button {
+    font-size: 16px;
+  }
+
+  .trophy-image {
+    width: 160px;
+  }
+}
+
+@media (max-width: 480px) {
+  .nav-bar {
+    flex-direction: column;
+    gap: 12px;
+    padding: 12px;
+  }
+
+  .top-image {
+    width: 100px;
+  }
+
+  .score-div {
+    gap: 15px;
+  }
+
+  .big-image {
+    width: 220px;
+    height: 150px;
+  }
+
+  .thumbnail-list {
+    grid-template-columns: repeat(auto-fill, minmax(70px, 1fr));
+    gap: 10px;
+  }
+
+  .your-score {
+    font-size: 24px;
+  }
+}
